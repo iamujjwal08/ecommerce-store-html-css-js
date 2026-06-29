@@ -51,48 +51,6 @@ ecommerce-website/
 
 ---
 
-## 🛠️ Installation
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/your-username/ecommerce-website.git
-```
-
-### Navigate to Project Directory
-
-```bash
-cd ecommerce-website
-```
-
-### Open the Project
-
-Simply open:
-
-```bash
-index.html
-```
-
-in your preferred web browser.
-
----
-
-## ▶️ Run the Project
-
-No additional setup is required.
-
-You can run the project by opening:
-
-```text
-index.html
-```
-
-directly in your browser.
-
-For a better development experience, use the VS Code Live Server extension.
-
----
-
 ## 📑 Pages Included
 
 ### 🏠 Home Page
@@ -158,23 +116,6 @@ For a better development experience, use the VS Code Live Server extension.
 * Smooth navigation experience.
 * Responsive layout across devices.
 
----
-
-## 📸 Screenshots
-
-Add screenshots here after uploading them to GitHub.
-
-Example:
-
-```md
-![Home Page](screenshots/home.png)
-
-![Shop Page](screenshots/shop.png)
-
-![Cart Page](screenshots/cart.png)
-```
-
----
 
 ## 🚀 Future Improvements
 
@@ -201,34 +142,6 @@ This project helped in understanding:
 * Local Storage Management
 * Front-End Project Organization
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a new branch.
-
-```bash
-git checkout -b feature-name
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Added new feature"
-```
-
-4. Push the branch.
-
-```bash
-git push origin feature-name
-```
-
-5. Open a Pull Request.
-
----
 
 ## 👨‍💻 Author
 
@@ -238,10 +151,4 @@ git push origin feature-name
 * HTML • CSS • JavaScript
 * Passionate about Web Development and UI Design
 
----
 
-## ⭐ Support
-
-If you found this project useful, please consider giving it a ⭐ on GitHub.
-
-It helps others discover the project and motivates further development.
